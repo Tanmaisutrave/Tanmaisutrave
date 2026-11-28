@@ -234,18 +234,6 @@ me.say_hello()
 
 <br/>
 
-<!-- CONTRIBUTION SNAKE -->
-
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Tanmaisutrave/Tanmaisutrave/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
-
-</div>
-
-<br/>
-
 <!-- FOOTER -->
 
 <div align="center">
