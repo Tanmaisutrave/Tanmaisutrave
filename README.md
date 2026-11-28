@@ -183,19 +183,78 @@ me.say_hello()
 
 ## `04` / GITHUB STATISTICS
 
+
+<!-- ======================================= -->
+<!-- MIDNIGHT TECH - GITHUB ANALYTICS -->
+<!-- ======================================= -->
+
+<h1 align="center">
+  <img src="https://img.shields.io/badge/01-GITHUB%20ANALYTICS-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Tracking+My+Coding+Journey;Consistency+%7C+Learning+%7C+Building" />
+</p>
+
+<!-- GITHUB STATS -->
+
+<h2 align="center">⚡ GITHUB STATISTICS</h2>
+
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tanmaisutrave&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C5CFC&text_color=F0F6FC&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tanmaisutrave&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C5CFC&text_color=F0F6FC&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanmaisutrave&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=F0F6FC" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Tanmaisutrave&theme=dark&hide_border=true&background=0D1117&ring=00D9FF&fire=7C5CFC&currStreakLabel=00D9FF" width="70%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanmaisutrave&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=F0F6FC" />
 
 </div>
 
----
+<br/>
+
+<!-- CONTRIBUTION STREAK -->
+
+<h2 align="center">🔥 CONTRIBUTION STREAK</h2>
+
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Tanmaisutrave&theme=dark&hide_border=true&background=0D1117&ring=00D9FF&fire=7C5CFC&currStreakLabel=00D9FF&sideLabels=F0F6FC&dates=8B949E" />
+
+</div>
+
+<br/>
+
+<!-- ACTIVITY GRAPH -->
+
+<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaisutrave&bg_color=0D1117&color=00D9FF&line=7C5CFC&point=00D9FF&area=true&hide_border=true&custom_title=Tanmai's%20Contribution%20Graph" width="100%" />
+
+</div>
+
+<br/>
+
+<!-- CONTRIBUTION SNAKE -->
+
+<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Tanmaisutrave/Tanmaisutrave/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+<br/>
+
+<!-- FOOTER -->
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/KEEP-CODING-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/KEEP-BUILDING-7C5CFC?style=for-the-badge&labelColor=0D1117"/>
+
+</div>
+
 
 ## `05` / CONTRIBUTION GRAPH
 
