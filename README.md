@@ -225,15 +225,17 @@ me.say_hello()
 <!-- ACTIVITY GRAPH -->
 
 
+
 <h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaisutrave&bg_color=0D1117&color=00D9FF&line=7C5CFC&point=00D9FF&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tanmaisutrave&bg_color=0D1117&color=00D9FF&line=7C5CFC&point=00D9FF&area=true&hide_border=true&custom_title=Tanmai's%20Contribution%20Graph"
     width="100%"
     alt="GitHub Contribution Activity Graph"
   />
 </div>
+
 
 
 <br/>
