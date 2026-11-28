@@ -134,11 +134,13 @@ A data visualization project exploring COVID-19 trends and insights.
 
 ## `05` / CONTRIBUTION GRAPH
 
-<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaisutrave&bg_color=0D1117&color=00D9FF&line=7C5CFC&point=00D9FF&area=true&hide_border=true" width="100%" />
+<h2 align="center">🐍 CONTRIBUTION ACTIVITY</h2>
 
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tanmaisutrave/Tanmaisutrave/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake"/>
+</p>
+
 
 ---
 
