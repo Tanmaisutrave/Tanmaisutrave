@@ -1,16 +1,195 @@
-## Hi there 👋
 
-<!--
-**Tanmaisutrave/Tanmaisutrave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- MIDNIGHT TECH | GITHUB PROFILE -->
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:172B4D&height=200&section=header&text=TANMAI%20SUTRAVE&fontSize=48&fontColor=00D9FF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Data%20%26%20AI%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Innovative+Software+Solutions;Exploring+AI+%26+Machine+Learning;Turning+Data+Into+Insights;Developing+Real-World+Projects" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://tanmai-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/tanmai-sutrave-45a462345">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-7C5CFC?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:tanmaysutrave@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-00D9FF?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## `01` / ABOUT ME
+
+```python
+class TanmaiSutrave:
+    def __init__(self):
+        self.name = "Tanmai Sutrave"
+        self.education = "B.Tech CSE"
+        self.college = "MLR Institute of Technology"
+        self.interests = [
+            "Software Development",
+            "Data Analytics",
+            "Artificial Intelligence",
+            "Machine Learning"
+        ]
+        self.languages = ["Python", "Java", "SQL"]
+        self.goal = "Building impactful technology"
+
+    def say_hello(self):
+        print("Welcome to my GitHub profile!")
+
+me = TanmaiSutrave()
+me.say_hello()
+```
+
+- 🎓 Computer Science student at MLR Institute of Technology.
+- 💻 Interested in building practical software applications.
+- 📊 Passionate about Data Analytics and visualization.
+- 🤖 Exploring AI, Machine Learning and Agentic AI.
+- 🏆 Winner – Data Analytics Domain, Workshop Carnival 2.0.
+- 🌐 Portfolio: [tanmai-portfolio.vercel.app](https://tanmai-portfolio.vercel.app/)
+
+---
+
+## `02` / TECH STACK
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" />
+</p>
+
+### Frameworks & Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,tailwind,git,github" />
+</p>
+
+### Data Analytics & AI
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" />
+</p>
+
+**Tools:** Power BI · Tableau · Excel · Pandas · NumPy · Matplotlib · Jupyter Notebook
+
+---
+
+## `03` / FEATURED PROJECTS
+
+### 01. Incident Memory Command Center
+AI-powered incident intelligence platform that analyzes incidents using historical memory.
+
+- FastAPI, React, Python, Hindsight, Groq AI
+- [Live Demo](https://incident-memory-command-center.onrender.com/)
+- [GitHub Repository](https://github.com/Tanmaisutrave/incident-memory-command-center)
+
+### 02. CampusBidX
+A real-time student auction platform with live bidding functionality.
+
+- React, Tailwind CSS, Node.js, Express, MongoDB, Socket.io
+- [GitHub Repository](https://github.com/Tanmaisutrave/campusbidx)
+
+### 03. NYC Taxi Behavior Analysis
+Data analytics project exploring NYC taxi trip patterns and travel behavior.
+
+- Python, Pandas, NumPy, Data Visualization
+- [Live Demo](https://nyc-taxi-anaylsis.vercel.app/)
+- [GitHub Repository](https://github.com/Tanmaisutrave/nyc-taxi-behavior-analysis)
+
+### 04. Digital Tradition Hub
+A MERN-stack application designed to preserve and showcase cultural traditions.
+
+- MongoDB, Express.js, React, Node.js
+- [Live Demo](https://digital-tradition-hub.vercel.app/)
+
+### 05. COVID-19 Analytics Dashboard
+A data visualization project exploring COVID-19 trends and insights.
+
+- Data Analytics, Visualization, Dashboard Development
+- [GitHub Repository](https://github.com/Tanmaisutrave/COVID19-Analytics-Dashboard)
+
+---
+
+## `04` / GITHUB STATISTICS
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tanmaisutrave&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C5CFC&text_color=F0F6FC&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanmaisutrave&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=F0F6FC" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Tanmaisutrave&theme=dark&hide_border=true&background=0D1117&ring=00D9FF&fire=7C5CFC&currStreakLabel=00D9FF" width="70%" />
+
+</div>
+
+---
+
+## `05` / CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaisutrave&bg_color=0D1117&color=00D9FF&line=7C5CFC&point=00D9FF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## `06` / ACHIEVEMENTS & CERTIFICATIONS
+
+- 🏆 Winner – Data Analytics Domain, Workshop Carnival 2.0.
+- 📜 HackerRank – Java Basic Certification.
+- 📊 GenAI Powered Data Analytics Job Simulation – Tata Forage.
+- 📈 Data Analytics Virtual Experience.
+- 📜 Excel – Simplilearn SkillUp.
+- 🎓 TCS iON Career Edge – Young Professional.
+- 🤖 Agentic AI Workshop – LangChain, LangGraph and RAG.
+
+---
+
+## `07` / CURRENTLY EXPLORING
+
+- Machine Learning & Artificial Intelligence
+- Agentic AI and RAG Systems
+- Advanced Data Analytics
+- Full-Stack Application Development
+- Data Structures and Algorithms
+
+---
+
+## `08` / CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/tanmai-sutrave-45a462345">
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
+</a>
+
+<a href="https://github.com/Tanmaisutrave">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" />
+</a>
+
+<a href="https://tanmai-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF" />
+</a>
+
+<a href="mailto:tanmaysutrave@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172B4D,100:0D1117&height=120&section=footer" width="100%" />
+
+**"Code. Create. Innovate. Repeat."**
+
+<sub>Thanks for visiting my profile! Let's build something amazing together.</sub>
+
+</div>
