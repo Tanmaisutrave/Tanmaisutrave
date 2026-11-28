@@ -82,39 +82,104 @@ me.say_hello()
 
 ## `03` / FEATURED PROJECTS
 
-### 01. Incident Memory Command Center
-AI-powered incident intelligence platform that analyzes incidents using historical memory.
 
-- FastAPI, React, Python, Hindsight, Groq AI
-- [Live Demo](https://incident-memory-command-center.onrender.com/)
-- [GitHub Repository](https://github.com/Tanmaisutrave/incident-memory-command-center)
+<h2 align="center">⚡ FEATURED PROJECTS</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECTS-04-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/BUILT_WITH-INNOVATION-7C5CFC?style=for-the-badge&labelColor=0D1117"/>
+</p>
 
-### 02. CampusBidX
-A real-time student auction platform with live bidding functionality.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- React, Tailwind CSS, Node.js, Express, MongoDB, Socket.io
-- [GitHub Repository](https://github.com/Tanmaisutrave/campusbidx)
+<h3 align="center">🧠 Incident Memory Command Center</h3>
 
-### 03. NYC Taxi Behavior Analysis
-Data analytics project exploring NYC taxi trip patterns and travel behavior.
+<p align="center">AI-powered incident intelligence platform that analyzes incidents using historical memory.</p>
 
-- Python, Pandas, NumPy, Data Visualization
-- [Live Demo](https://nyc-taxi-anaylsis.vercel.app/)
-- [GitHub Repository](https://github.com/Tanmaisutrave/nyc-taxi-behavior-analysis)
+<p align="center">
+<img src="https://img.shields.io/badge/Python-00D9FF?style=flat-square&logo=python&logoColor=black"/>
+<img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=00D9FF"/>
+</p>
 
-### 04. Digital Tradition Hub
-A MERN-stack application designed to preserve and showcase cultural traditions.
+<p align="center">
+<a href="https://incident-memory-command-center.onrender.com/">🔗 LIVE DEMO</a>
+</p>
+<p align="center">
+<a href="https://github.com/Tanmaisutrave/incident-memory-command-center">VIEW SOURCE CODE →</a>
+</p>
 
-- MongoDB, Express.js, React, Node.js
-- [Live Demo](https://digital-tradition-hub.vercel.app/)
+</td>
+<td width="50%" valign="top">
 
-### 05. COVID-19 Analytics Dashboard
-A data visualization project exploring COVID-19 trends and insights.
+<h3 align="center">🔨 CampusBidX</h3>
 
-- Data Analytics, Visualization, Dashboard Development
-- [GitHub Repository](https://github.com/Tanmaisutrave/COVID19-Analytics-Dashboard)
+<p align="center">Real-time student auction platform with live bidding functionality.</p>
 
----
+<p align="center">
+<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Socket.io-0D1117?style=flat-square&logo=socket.io&logoColor=7C5CFC"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/Tanmaisutrave/campusbidx">VIEW SOURCE CODE →</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🚕 NYC Taxi Behavior Analysis</h3>
+
+<p align="center">Data analytics project exploring taxi trips, travel patterns and behavioral insights.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-00D9FF?style=flat-square&logo=python&logoColor=black"/>
+<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Analytics-0D1117?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://nyc-taxi-anaylsis.vercel.app/">🔗 LIVE DEMO</a>
+</p>
+<p align="center">
+<a href="https://github.com/Tanmaisutrave/nyc-taxi-behavior-analysis">VIEW SOURCE CODE →</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🌏 Digital Tradition Hub</h3>
+
+<p align="center">MERN-stack platform designed to preserve and showcase cultural traditions.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=00D9FF"/>
+</p>
+
+<p align="center">
+<a href="https://digital-tradition-hub.vercel.app/">🔗 LIVE DEMO</a>
+</p>
+<p align="center">
+<a href="https://github.com/Tanmaisutrave/Digital-Tradition-Hub">VIEW SOURCE CODE →</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <i>More projects coming soon...</i>
+</p>
+
 
 ## `04` / GITHUB STATISTICS
 
