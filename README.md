@@ -1,25 +1,25 @@
 
-<!-- MIDNIGHT TECH | GITHUB PROFILE -->
+<!-- MIDNIGHT TECH PROFILE BANNER -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:172B4D&height=200&section=header&text=TANMAI%20SUTRAVE&fontSize=48&fontColor=00D9FF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Data%20%26%20AI%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Innovative+Software+Solutions;Exploring+AI+%26+Machine+Learning;Turning+Data+Into+Insights;Developing+Real-World+Projects" alt="Typing SVG" />
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:102A43,65:164E63,100:4C1D95&height=250&section=header&text=TANMAI%20SUTRAVE&fontSize=52&fontColor=00D9FF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20DATA%20%26%20AI%20ENTHUSIAST&descSize=15&descColor=F0F6FC&descAlignY=58&animation=fadeIn&stroke=00D9FF&strokeWidth=1"
+  width="100%"
+  alt="Tanmai Sutrave Midnight Tech Banner"
+/>
 
 <br/>
 
-<a href="https://tanmai-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/tanmai-sutrave-45a462345">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-7C5CFC?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:tanmaysutrave@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-00D9FF?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Innovative+Software+Solutions;Exploring+Artificial+Intelligence;Turning+Data+Into+Insights;Creating+Real-World+Projects"
+  alt="Developer introduction"
+/>
 
 </div>
+
+---
+
 
 ---
 
