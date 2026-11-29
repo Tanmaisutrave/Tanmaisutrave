@@ -55,27 +55,67 @@ me.say_hello()
 
 ## `02` / TECH STACK
 
-### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" />
+<!-- ====================================== -->
+<!-- MIDNIGHT TECH - TECHNOLOGY STACK -->
+<!-- ====================================== -->
+
+<h2 align="center">⚡ TECH STACK & EXPERTISE</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TECHNOLOGIES-TOOLS-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/BUILDING-INNOVATION-7C5CFC?style=for-the-badge&labelColor=0D1117"/>
 </p>
 
-### Frameworks & Development
+<!-- PROGRAMMING LANGUAGES -->
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,tailwind,git,github" />
+<h3 align="center">💻 Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css&theme=dark" />
 </p>
 
-### Data Analytics & AI
+<!-- DATA ANALYTICS -->
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" />
+<h3 align="center">📊 Data Analytics & Visualization</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 </p>
 
-**Tools:** Power BI · Tableau · Excel · Pandas · NumPy · Matplotlib · Jupyter Notebook
+<!-- WEB DEVELOPMENT -->
 
----
+<h3 align="center">🌐 Web Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind,fastapi&theme=dark"/>
+</p>
+
+<!-- TOOLS -->
+
+<h3 align="center">🛠️ Tools & Platforms</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux&theme=dark"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+</p>
+
+<!-- END -->
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LEARN-EXPLORE-BUILD-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+</p>
+
+
 
 ## `03` / FEATURED PROJECTS
 
