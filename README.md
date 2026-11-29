@@ -1,25 +1,14 @@
 
-<!-- MIDNIGHT TECH PROFILE BANNER -->
 
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:102A43,65:164E63,100:4C1D95&height=250&section=header&text=TANMAI%20SUTRAVE&fontSize=52&fontColor=00D9FF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20DATA%20%26%20AI%20ENTHUSIAST&descSize=15&descColor=F0F6FC&descAlignY=58&animation=fadeIn&stroke=00D9FF&strokeWidth=1"
+  src="./midnight-tech-banner.png"
   width="100%"
-  alt="Tanmai Sutrave Midnight Tech Banner"
-/>
-
-<br/>
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Innovative+Software+Solutions;Exploring+Artificial+Intelligence;Turning+Data+Into+Insights;Creating+Real-World+Projects"
-  alt="Developer introduction"
+  alt="Tanmai Sutrave - Midnight Tech Banner"
 />
 
 </div>
-
----
-
 
 ---
 
