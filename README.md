@@ -279,54 +279,110 @@ me.say_hello()
 
 ---
 
-## `06` / ACHIEVEMENTS & CERTIFICATIONS
 
-- 🏆 Winner – Data Analytics Domain, Workshop Carnival 2.0.
-- 📜 HackerRank – Java Basic Certification.
-- 📊 GenAI Powered Data Analytics Job Simulation – Tata Forage.
-- 📈 Data Analytics Virtual Experience.
-- 📜 Excel – Simplilearn SkillUp.
-- 🎓 TCS iON Career Edge – Young Professional.
-- 🤖 Agentic AI Workshop – LangChain, LangGraph and RAG.
+<!-- ====================================== -->
+<!-- MIDNIGHT TECH - ACHIEVEMENTS -->
+<!-- ====================================== -->
 
----
-
-## `07` / CURRENTLY EXPLORING
-
-- Machine Learning & Artificial Intelligence
-- Agentic AI and RAG Systems
-- Advanced Data Analytics
-- Full-Stack Application Development
-- Data Structures and Algorithms
-
----
-
-## `08` / CONNECT WITH ME
+<h2 align="center">🏆 ACHIEVEMENTS & AWARDS</h2>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/tanmai-sutrave-45a462345">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
-</a>
+<table>
+<tr>
+<td align="center" width="50%">
 
-<a href="https://github.com/Tanmaisutrave">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" />
-</a>
+### 🥇 Workshop Carnival 2.0
 
-<a href="https://tanmai-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF" />
-</a>
+**Winner – Data Analytics Domain**
 
-<a href="mailto:tanmaysutrave@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF" />
-</a>
+CIE, MLR Institute of Technology
+
+April 2026
+
+</td>
+<td align="center" width="50%">
+
+### 🏅 Hackathons & Challenges
+
+**India.Runs / Redrob Candidate Discovery**
+
+AI-powered candidate ranking challenge
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<!-- ====================================== -->
+<!-- CERTIFICATIONS -->
+<!-- ====================================== -->
+
+<h2 align="center">📜 CERTIFICATIONS & LEARNING</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HackerRank-Java%20Basic-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/TATA-GenAI%20Data%20Analytics-7C5CFC?style=for-the-badge&labelColor=0D1117"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172B4D,100:0D1117&height=120&section=footer" width="100%" />
+<img src="https://img.shields.io/badge/Simplilearn-Excel-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/HP%20LIFE-Data%20Science%20%26%20Analytics-7C5CFC?style=for-the-badge&labelColor=0D1117"/>
 
-**"Code. Create. Innovate. Repeat."**
+<br/><br/>
 
-<sub>Thanks for visiting my profile! Let's build something amazing together.</sub>
+<img src="https://img.shields.io/badge/TCS%20iON-Career%20Edge-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-Virtual%20Experience-7C5CFC?style=for-the-badge&labelColor=0D1117"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ISOC%20India-UA%20Day%202026-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Agentic%20AI-Workshop-7C5CFC?style=for-the-badge&labelColor=0D1117"/>
 
 </div>
+
+<br/>
+
+<!-- ====================================== -->
+<!-- CONTACT -->
+<!-- ====================================== -->
+
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/tanmai-sutrave-45a462345">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="mailto:tanmaysutrave@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+
+  <a href="https://github.com/Tanmaisutrave">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<br/>
+
+<!-- ====================================== -->
+<!-- FOOTER -->
+<!-- ====================================== -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:164E63&height=3&section=footer" width="100%"/>
+
+<h3>💜 THANK YOU FOR VISITING MY PROFILE</h3>
+
+<p>Building • Learning • Innovating</p>
+
+<img src="https://img.shields.io/badge/KEEP-CODING-00D9FF?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/KEEP-INNOVATING-7C5CFC?style=for-the-badge&labelColor=0D1117"/>
+
+</div>
+
