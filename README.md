@@ -153,9 +153,15 @@ goal: Transforming ideas into impactful solutions
   <i>Every contribution tells a part of my coding journey.</i>
 </p>
 
+
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaisutrave&bg_color=0D1117&color=FFFFFF&line=FF3030&point=FF3030&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph"/>
+  <img
+    width="95%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tanmaisutrave&bg_color=0D1117&color=FFFFFF&line=FF3030&point=FF3030&area=true&hide_border=true&custom_title=Contribution%20Activity"
+    alt="GitHub Contribution Activity Graph"
+  />
 </p>
+
 
 <p align="center">
   <img width="95%" src="https://raw.githubusercontent.com/Tanmaisutrave/Tanmaisutrave/output/github-contribution-grid-snake.svg" alt="Red Contribution Snake"/>
