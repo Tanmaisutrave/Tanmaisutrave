@@ -16,8 +16,6 @@
 
 <div align="center">
 
-<h3>SOFTWARE ENGINEER | DATA ENTHUSIAST | LIFELONG LEARNER</h3>
-
 <p><i>Dream • Code • Analyze • Innovate</i></p>
 
 </div>
