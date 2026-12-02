@@ -154,7 +154,7 @@ goal: Transforming ideas into impactful solutions
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaisutrave&bg_color=0D1117&color=FFFFFF&line=FF3030&point=FF3030&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaisutrave&bg_color=0D1117&color=FFFFFF&line=FF3030&point=FF3030&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph"/>
 </p>
 
 <p align="center">
