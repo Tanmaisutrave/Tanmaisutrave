@@ -117,6 +117,43 @@ goal: Transforming ideas into impactful solutions
   <sub>MASTER THE TOOLS. BUILD THE FUTURE.</sub>
 </p>
 
+
+<!-- CHAPTER 02: THE TRAINING ARC -->
+
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1&pause=999999&color=FF3030&center=true&vCenter=true&width=650&lines=CH.+02+%2F+THE+TRAINING+ARC" alt="THE TRAINING ARC"/>
+</h2>
+
+<p align="center">
+  <i>Every commit is another step forward.</i>
+</p>
+
+<br/>
+
+<h3 align="center">📊 GITHUB STATISTICS</h3>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tanmaisutrave&show_icons=true&theme=transparent&hide_border=true&title_color=FF3030&icon_color=FF3030&text_color=FFFFFF&ring_color=FF3030" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanmaisutrave&layout=compact&theme=transparent&hide_border=true&title_color=FF3030&text_color=FFFFFF" />
+</p>
+
+<h3 align="center">🔥 CONTRIBUTION STREAK</h3>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=Tanmaisutrave&theme=dark&hide_border=true&ring=FF3030&fire=FF3030&currStreakLabel=FF3030&sideLabels=FFFFFF&dates=999999" />
+</p>
+
+<br/>
+
+<hr/>
+
+<p align="center">
+  <sub>CONSISTENCY BUILDS MASTERY.</sub>
+</p>
+
+---
+
+
 ---
 
 <div align="center">
