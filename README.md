@@ -147,6 +147,21 @@ goal: Transforming ideas into impactful solutions
 
 <hr/>
 
+<h2 align="center">🐍 CONTRIBUTION RECORD</h2>
+
+<p align="center">
+  <i>Every contribution tells a part of my coding journey.</i>
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaisutrave&bg_color=0D1117&color=FFFFFF&line=FF3030&point=FF3030&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+</p>
+
+<p align="center">
+  <img width="95%" src="./profile/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+</p>
+
+
 <p align="center">
   <sub>CONSISTENCY BUILDS MASTERY.</sub>
 </p>
