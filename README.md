@@ -61,6 +61,68 @@ goal: Transforming ideas into impactful solutions
 
 ---
 
+
+---
+
+<!-- CHAPTER 01: THE ARSENAL -->
+
+<h2 align="center">⚔️ THE ARSENAL</h2>
+
+<p align="center">
+  <i>My weapons of choice for building, analyzing and innovating.</i>
+</p>
+
+<br/>
+
+<h3 align="center">⌨️ PROGRAMMING LANGUAGES</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,c&theme=dark" />
+</p>
+
+<h3 align="center">🌐 WEB DEVELOPMENT</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express&theme=dark" />
+</p>
+
+<h3 align="center">🗄️ DATABASES & DATA SCIENCE</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,python&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+<h3 align="center">📊 DATA ANALYTICS</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+</p>
+
+<h3 align="center">🛠️ TOOLS & PLATFORMS</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+</p>
+
+<br/>
+
+<p align="center">
+  <b>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</b>
+  <br/>
+  <sub>MASTER THE TOOLS. BUILD THE FUTURE.</sub>
+</p>
+
+---
+
+
 <div align="center">
 
 <sub>「 CODE. CREATE. CONQUER. 」</sub>
