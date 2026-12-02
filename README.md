@@ -181,7 +181,7 @@ goal: Transforming ideas into impactful solutions
   <i>Ideas are better when they're built together.</i>
 </p>
 
-<table width="100%">
+<table align="center" width="85%">
 <tr>
 <td width="55%" align="left">
 
