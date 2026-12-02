@@ -175,9 +175,9 @@ goal: Transforming ideas into impactful solutions
 </p>
 
 
-<h2 align="center">
-  <span>✦</span> THE <span style="color:#FF3030;">NEXT CONNECTION</span>
-</h2>
+<p align="center">
+  <img src="./profile/next-connection.svg" width="600" alt="THE NEXT CONNECTION"/>
+</p>
 
 <p align="center">
   <i>Ideas are better when they're built together.</i>
