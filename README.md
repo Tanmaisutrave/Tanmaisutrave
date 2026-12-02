@@ -58,7 +58,7 @@ goal: Transforming ideas into impactful solutions
 ```
 
 <!-- CHAPTER 01: THE ARSENAL -->
-
+---
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=1&pause=999999&color=FF3030&center=true&vCenter=true&width=500&lines=%E2%9A%94%EF%B8%8F+THE+ARSENAL" alt="THE ARSENAL" />
@@ -117,7 +117,6 @@ goal: Transforming ideas into impactful solutions
   <sub>MASTER THE TOOLS. BUILD THE FUTURE.</sub>
 </p>
 
----
 ---
 
 <div align="center">
