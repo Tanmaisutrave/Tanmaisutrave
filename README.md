@@ -172,6 +172,16 @@ goal: Transforming ideas into impactful solutions
   <sub>CONSISTENCY BUILDS MASTERY.</sub>
 </p>
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3030&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing+together." />
+
+<br/>
+
+<i>Consistency builds mastery. Every line of code moves me forward.</i>
+
+</div>
+
 ---
 
 
