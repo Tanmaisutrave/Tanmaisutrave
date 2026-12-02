@@ -133,8 +133,8 @@ goal: Transforming ideas into impactful solutions
 <h3 align="center">📊 GITHUB STATISTICS</h3>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tanmaisutrave&show_icons=true&theme=transparent&hide_border=true&title_color=FF3030&icon_color=FF3030&text_color=FFFFFF&ring_color=FF3030" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanmaisutrave&layout=compact&theme=transparent&hide_border=true&title_color=FF3030&text_color=FFFFFF" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub Statistics"/>
+  <img width="49%" src="./profile/top-langs.svg" alt="Top Languages"/>
 </p>
 
 <h3 align="center">🔥 CONTRIBUTION STREAK</h3>
