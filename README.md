@@ -148,7 +148,7 @@ goal: Transforming ideas into impactful solutions
 <hr/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=1&pause=999999&color=FF3030&center=true&vCenter=true&width=600&lines=🐍+CONTRIBUTION+RECORD" alt="CONTRIBUTION RECORD"/>
+  <img src="./profile/contribution-record.svg" width="600" alt="Contribution Record"/>
 </p>
 
 <p align="center">
