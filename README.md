@@ -174,6 +174,60 @@ goal: Transforming ideas into impactful solutions
   <sub>CONSISTENCY BUILDS MASTERY.</sub>
 </p>
 
+
+<h2 align="center">✦ THE NEXT CONNECTION</h2>
+
+<p align="center">
+  <i>Ideas are better when they're built together.</i>
+</p>
+
+<table width="100%">
+<tr>
+<td width="55%" align="left">
+
+### LET'S BUILD SOMETHING EXTRAORDINARY.
+
+Turning curiosity into code, ideas into projects, and challenges into opportunities.
+
+**Have an idea, opportunity, or interesting project? Let's connect.**
+
+<sub>— TANMAI SUTRAVE</sub>
+
+</td>
+<td width="45%" align="center">
+
+### FIND ME HERE
+
+<a href="mailto:tanmaysutrave@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-FF3030?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<br/><br/>
+<a href="https://www.linkedin.com/in/tanmai-sutrave-45a462345">
+  <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=FF3030"/>
+</a>
+<br/><br/>
+<a href="https://tanmai-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=for-the-badge&logo=vercel&logoColor=FF3030"/>
+</a>
+<br/><br/>
+<a href="https://github.com/Tanmaisutrave">
+  <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=FF3030"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+  <br/>
+  <b>END OF TRANSMISSION · THE JOURNEY CONTINUES.</b>
+  <br/>
+  <sub>© Tanmai Sutrave</sub>
+</p>
+
+
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=FF3030&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing+together." />
