@@ -61,6 +61,11 @@ goal: Transforming ideas into impactful solutions
 
 ---
 
+<div align="center">
+
+<sub>「 CODE. CREATE. CONQUER. 」</sub>
+
+</div>
 
 ---
 
@@ -122,13 +127,5 @@ goal: Transforming ideas into impactful solutions
 
 ---
 
-
-<div align="center">
-
-<sub>「 CODE. CREATE. CONQUER. 」</sub>
-
-</div>
-
----
 
 <!-- END OF PROFILE HEADER -->
