@@ -121,7 +121,7 @@ goal: Transforming ideas into impactful solutions
 <!-- CHAPTER 02: THE TRAINING ARC -->
 
 <h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1&pause=999999&color=FF3030&center=true&vCenter=true&width=650&lines=%2F+THE+TRAINING+ARC" alt="THE TRAINING ARC"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1&pause=999999&color=FF3030&center=true&vCenter=true&width=650&lines=CH.+02+THE+TRAINING+ARC" alt="THE TRAINING ARC"/>
 </h2>
 
 <p align="center">
