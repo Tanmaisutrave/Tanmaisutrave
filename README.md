@@ -57,16 +57,6 @@ currently_building: Real-world software projects
 goal: Transforming ideas into impactful solutions
 ```
 
----
-
-<div align="center">
-
-<sub>「 CODE. CREATE. CONQUER. 」</sub>
-
-</div>
-
----
-
 <!-- CHAPTER 01: THE ARSENAL -->
 
 
@@ -128,6 +118,14 @@ goal: Transforming ideas into impactful solutions
 </p>
 
 ---
+---
 
+<div align="center">
+
+<sub>「 CODE. CREATE. CONQUER. 」</sub>
+
+</div>
+
+---
 
 <!-- END OF PROFILE HEADER -->
