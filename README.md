@@ -147,7 +147,9 @@ goal: Transforming ideas into impactful solutions
 
 <hr/>
 
-<h2 align="center">🐍 CONTRIBUTION RECORD</h2>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=1&pause=999999&color=FF3030&center=true&vCenter=true&width=600&lines=🐍+CONTRIBUTION+RECORD" alt="CONTRIBUTION RECORD"/>
+</p>
 
 <p align="center">
   <i>Every contribution tells a part of my coding journey.</i>
