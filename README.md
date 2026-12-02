@@ -1,17 +1,47 @@
 
-<!-- ============================================ -->
-<!-- TANMAI SUTRAVE | ANIME DEVELOPER PROFILE -->
-<!-- ============================================ -->
+
+<!-- ANIME RED PROFILE BANNER -->
 
 <div align="center">
 
-<!-- PROFILE BANNER -->
-
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0F,50:4A1015,100:990F1B&height=220&section=header&text=TANMAI%20SUTRAVE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20DATA%20%26%20AI%20ENTHUSIAST&descSize=14&descColor=FF5555&descAlignY=58&animation=fadeIn"
+  src="./anime-profile-banner.png"
   width="100%"
-  alt="Tanmai Sutrave Profile Banner"
+  alt="Tanmai Sutrave - Code Among the Stars"
 />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<h3>SOFTWARE ENGINEER | DATA ENTHUSIAST | LIFELONG LEARNER</h3>
+
+<p><i>Dream • Code • Analyze • Innovate</i></p>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://github.com/Tanmaisutrave">
+<img src="https://img.shields.io/badge/GitHub-Profile-FFFFFF?style=for-the-badge&logo=github&logoColor=black&labelColor=CC2027"/>
+</a>
+
+<a href="https://www.linkedin.com/in/tanmai-sutrave-45a462345">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=991B1B"/>
+</a>
+
+<a href="https://tanmai-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-FFFFFF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=CC2027"/>
+</a>
+
+</div>
+
+---
+
 
 <!-- TYPING INTRO -->
 
