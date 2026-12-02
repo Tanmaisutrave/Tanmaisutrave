@@ -158,7 +158,7 @@ goal: Transforming ideas into impactful solutions
 </p>
 
 <p align="center">
-  <img width="95%" src="./profile/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+  <img width="95%" src="https://raw.githubusercontent.com/Tanmaisutrave/Tanmaisutrave/output/github-contribution-grid-snake.svg" alt="Red Contribution Snake"/>
 </p>
 
 
