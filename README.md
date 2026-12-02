@@ -69,10 +69,12 @@ goal: Transforming ideas into impactful solutions
 
 <!-- CHAPTER 01: THE ARSENAL -->
 
-<h2 align="center"><span style="color:#FF3030;">⚔️ THE ARSENAL</span></h2>
+<h2 align="center">
+  <span style="color:#FF3030;">⚔️ THE ARSENAL</span>
+</h2>
 
 <p align="center">
-  <i>My weapons of choice for building, analyzing and innovating.</i>
+  <i><span style="color:#FF5555;">My weapons of choice for building, analyzing and innovating.</span></i>
 </p>
 
 <br/>
